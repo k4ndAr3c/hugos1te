@@ -9,8 +9,13 @@ This is an old screenshot of my root-me profile. Bots make hard life, lightweigh
 
 ## 10 Nov 2026
 
-![old-profile](https://github.com/k4ndAr3c/hugos1te/raw/refs/heads/master/images/root-me_score.png)
+<a href="https://www.root-me.org/k4ndar3c" target="_blank">
+    <img
+        src="https://github.com/k4ndAr3c/hugos1te/raw/refs/heads/master/images/root-me_score.png"
+        alt="Root-Me score"
+        style="width: 100%; max-width: 900px; height: auto; display: block; margin: auto;">
+</a>
 
-#### online profile
+## Online profile
 
-[rm-profile](https://www.root-me.org/k4ndar3c)
+[Root-Me profile](https://www.root-me.org/k4ndar3c)
