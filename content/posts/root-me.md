@@ -13,4 +13,4 @@ This is an old screenshot of my root-me profile. Bots make hard life, lightweigh
 
 #### online profile
 
-![rm-profile](https://www.root-me.org/k4ndar3c)
+[rm-profile](https://www.root-me.org/k4ndar3c)
