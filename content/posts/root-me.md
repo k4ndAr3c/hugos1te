@@ -11,7 +11,7 @@ This is an old screenshot of my root-me profile. Bots make hard life, lightweigh
 
 <a href="https://www.root-me.org/k4ndar3c" target="_blank">
     <img
-        src="https://github.com/k4ndAr3c/hugos1te/raw/refs/heads/master/images/root-me_score.png"
+        src="images/root-me_score.png"
         alt="Root-Me score"
         style="width: 100%; max-width: 900px; height: auto; display: block; margin: auto;">
 </a>
