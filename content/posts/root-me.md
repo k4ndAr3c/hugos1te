@@ -9,7 +9,7 @@ This is an old screenshot of my root-me profile. Bots make hard life, lightweigh
 
 ## 10 Nov 2026
 
-<img src="images/root-me_score.png" alt="Root-Me score" style="width: 100%; max-width: 900px; height: auto; display: block; margin: auto;">
+<img src="../images/root-me_score.png" alt="Root-Me score" style="width: 100%; max-width: 900px; height: auto; display: block; margin: auto;">
 
 ## Online profile
 
