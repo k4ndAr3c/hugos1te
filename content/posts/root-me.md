@@ -9,7 +9,7 @@ This is an old screenshot of my root-me profile. Bots make hard life, lightweigh
 
 ## 10 Nov 2026
 
-![old-profile](https://github.com/k4ndAr3c/hugos1te/blob/ce56a40f60e34bef57ae79d0eb927691f0518684/images/root-me_score.png)
+![old-profile](https://github.com/k4ndAr3c/hugos1te/raw/refs/heads/master/images/root-me_score.png)
 
 ## Online profile
 
