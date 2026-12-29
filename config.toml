@@ -21,7 +21,7 @@ url = "mailto:kandarec@proton.me"
 [[params.social]]
 key = 2
 name = "root-me"
-url = "https://www.root-me.org/k4ndar3c"
+url = "https://k4ndar3c.github.io/hugos1te/posts/root-me"
 
 [[params.social]]
 key = 3
@@ -41,7 +41,7 @@ url = "https://k4ndar3c.github.io/hugos1te/shellfolio.html"
 [[params.social]]
 key = 6
 name = "symbols"
-url = "https://k4ndar3c.github.io/hugos1te/symbols_gallery/"
+rl = "https://k4ndar3c.github.io/hugos1te/symbols_gallery/"
 
 [menu]
   [[menu.header]]
